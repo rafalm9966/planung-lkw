@@ -1,18 +1,20 @@
-Planung LKW – Android PWA, wersja z dwoma zestawami zdjęć
+PLANUNG LKW – poprawka instalacji PWA
 
-Funkcje:
-- osobny wybór zdjęć z ilością palet: maksymalnie 10 zdjęć;
-- osobny wybór zdjęć z kolejnością produkcji: maksymalnie 10 zdjęć;
-- OCR tekstu niemieckiego i angielskiego w obu grupach;
-- edytowalna tabela, możliwość zmiany kolejności strzałkami;
-- osobna pozycja Handbeilage Telz;
-- eksport PDF z polami Tour/LKW.
+Wgraj zawartość tego folderu do głównego katalogu repozytorium GitHub:
+- zastąp manifest.webmanifest
+- zastąp sw.js
+- dodaj folder icons z dwoma plikami PNG
 
-Użycie:
-1. Opublikuj zawartość ZIP na hostingu HTTPS.
-2. Otwórz adres w Chrome na Androidzie.
-3. Menu ⋮ → Zainstaluj aplikację / Dodaj do ekranu głównego.
+Nie usuwaj ani nie zastępuj index.html.
+
+Po wgraniu:
+1. GitHub → Settings → Pages: sprawdź, czy źródłem jest main / (root).
+2. Otwórz w Chrome: https://rafalm9966.github.io/planung-lkw/
+3. Odśwież stronę, najlepiej dwa razy.
+4. Chrome → Ustawienia → Ustawienia witryn → Wszystkie witryny → github.io → Wyczyść i zresetuj (jeśli stara wersja nadal się pokazuje).
+5. Zamknij kartę, otwórz stronę ponownie i sprawdź menu ⋮.
 
 Uwaga:
-OCR pokazuje rozpoznany tekst, ale nie przypisuje jeszcze automatycznie każdej wartości do podkategorii i nie ustala samodzielnie kolejności. Wynik należy zweryfikować i wprowadzić/poprawić w tabeli przed eksportem PDF.
-OCR i PDF korzystają z bibliotek CDN, więc potrzebują internetu.
+- Ta paczka poprawia manifest, ikony i cache PWA.
+- Nie zmienia funkcji OCR ani tabeli w istniejącym index.html.
+- Jeśli index.html nie zawiera linku do manifestu i rejestracji sw.js, instalacja nadal może nie być dostępna. W takim przypadku trzeba będzie poprawić także index.html.
